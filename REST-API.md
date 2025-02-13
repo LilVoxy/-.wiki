@@ -27,4 +27,5 @@
 
 ### Документирование
 **Open API** - [Введение в OpenAPI: ёмко и полезно о важном](https://habr.com/ru/companies/docdoc/articles/880476/)
+
 **Swagger** - [Swagger (OpenAPI 3.0)](https://habr.com/ru/articles/541592/)
