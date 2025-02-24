@@ -1,0 +1,2 @@
+# UML диаграмма для архитектуры Мессенджера
+![ZLRDRjD04BvRyZkiUY58pGjmG0K24geYLHJ48Uh13LOF_GbA0XU4L9EMWbgfK77WW5egE71qqwQ9yoln1Bklm9FmpQp_ihQXaUBOkplVp7pppJXBhRRJRB_QthAjMqAUofdQbJrvXUy8tuaSo9wGGpcLOpd3TKABwXtkka9vSg0yFFJaM1tQbcszTEgRpeOh5kGPJepKaU](https://github.com/user-attachments/assets/7050470b-8ada-4cb0-9696-cb22988c84cc)
