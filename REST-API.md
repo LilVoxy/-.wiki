@@ -1,4 +1,14 @@
 [REST API в PHP](https://kurshub.ru/journal/blog/rest-api-na-php-prosto-o-slozhnom/)
+
+***
+структура REST API в проекте
+
+https://boardmix.com/app/share/CAE.CNWDVSABKhDgldXttTR0RvI6knalTq34MAZAAQ/bplUk3，
+
+
+
+***
+
 ### Зачем нужен REST API
 Во многих приложениях REST API необходим, потому что это самый легкий способ создания, чтения, обновления или удаления информации между различными приложениями через Интернет или протокол HTTP. Эта информация представляется пользователю в одно мгновение, особенно если использовать JavaScript для отображения данных на веб-странице
 ### Где используется REST API
