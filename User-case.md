@@ -86,3 +86,4 @@
 - Разрешить пользователям сообщать об ошибках с изображениями.  
 
 ![Проблемы с загрузкой изображений](https://github.com/user-attachments/assets/0fc204cf-f45b-4a56-b923-0d86eab20852)
+![ебал я рот этих диаграмм](https://github.com/user-attachments/assets/992dd9a7-4a6e-4946-940a-a03b1868fbad)
