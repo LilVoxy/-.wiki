@@ -1,5 +1,5 @@
-![UML Use Case Diagram](https://github.com/user-attachments/assets/2627f2db-d08e-4c94-beab-554e65347a66)
 
+![UML Use Case Diagram (1)](https://github.com/user-attachments/assets/b4c3dfdd-90a6-4d57-a3b6-fb4ac4966d16)
 
 ***
 # 1. Ситуация:
